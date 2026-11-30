@@ -1,0 +1,7 @@
+{
+  "gs-136": {
+    "answer": "Not by itself. Florida Medicaid covers the most cost-effective mode of non-emergency transportation when the recipient has no other means of transportation, requires assistance during transport to a Florida Medicaid covered service, and the mode of transport is medically appropriate for the recipient's mental or physical condition as determined by a licensed health care professional. Medicare is different: if any other means of transport could be used without endangering the patient's health, nothing is paid for an ambulance, whether or not that other transport is actually available.",
+    "quote_append_to_segment_1": "The recipient requires assistance during transport to a Florida Medicaid covered service. The mode of transport is medically appropriate for the recipient's mental or physical condition as determined by a licensed health care professional.",
+    "why": "Corrected on Nov 30, 2026, after the runs, by the set's verifier (Alvaro Reis): the original gold answer named only the first of the three Florida Medicaid NET conditions the policy page lists, and the gold answer must name all three. The quote gains the other two conditions from the same page. Recourse's own golden.csv is unchanged; this correction applies to this benchmark only."
+  }
+}

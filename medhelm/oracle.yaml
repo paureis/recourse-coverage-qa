@@ -1,0 +1,7 @@
+name: RECOURSE-COVERAGE-QA-ORACLE
+description: RECOURSE-COVERAGE-QA-ORACLE asks the same 160 questions with the full text of each row's gold pages as context (two near-miss pages for the 10 unanswerable rows). The score that matters here comes from the Recourse judge (see README); rouge_l is a placeholder so HELM can run on CPU.
+prompt_file: medhelm/oracle_prompt.txt
+dataset_file: medhelm/recourse_qa.csv
+max_tokens: 16000
+metrics:
+  - name: rouge_l

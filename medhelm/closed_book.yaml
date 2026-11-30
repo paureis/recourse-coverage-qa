@@ -1,0 +1,7 @@
+name: RECOURSE-COVERAGE-QA-CLOSED-BOOK
+description: RECOURSE-COVERAGE-QA-CLOSED-BOOK asks 160 human-verified questions about public Florida Medicaid, Medicare and HIPAA rules with no documents shown. The score that matters here comes from the Recourse judge (see README); rouge_l is a placeholder so HELM can run on CPU.
+prompt_file: medhelm/closed_book_prompt.txt
+dataset_file: medhelm/recourse_qa.csv
+max_tokens: 16000
+metrics:
+  - name: rouge_l
