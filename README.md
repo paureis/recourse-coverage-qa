@@ -67,7 +67,7 @@ Two models on Fireworks serverless, 3 runs each per mode, same prompt and settin
 | Closed book, correct of 150 answerable | Muse Spark Open | 27.3% | 28.0% | 26.7% | 27.3% | 1.3 |
 
 **What it shows:**
-- **With the page, the set is too easy to separate these two models.** The gap between their means is 0.2 points, below both spreads. 955 of the 960 answers (99.5%) are correct or partially correct.
+- **With the page, the set is too easy to separate these two models.** The gap between their means is 0.2 points, below both spreads. 895 of the 900 answers to answerable rows are graded correct or partially correct, and all 60 answers to the unanswerable rows decline.
 - **Closed book, the models separate, but on recall.** The gap is 5.6 points, larger than both spreads. That measures what each model remembers about Florida Medicaid and Medicare, not whether it can read a policy.
 - **Identical runs move.** At temperature 0, Muse Spark Open declined 29, 33 and 23 of the 150 answerable questions closed book across the three runs, while its correct rate moved 1.3 points.
 
@@ -116,7 +116,7 @@ This is one person on 30 answers. It is not a measured error rate for the judge.
 | Muse Spark Open | `accounts/fireworks/models/muse-spark-open` | $1.25, $4.25 |
 | DeepSeek V4.1 Flash | `accounts/fireworks/models/deepseek-v4p1-flash` | $0.30, $1.20 |
 
-The planned second model was `gpt-oss-120b`. On Nov 29, 2026 Fireworks listed it, but every call returned "Model not found", so DeepSeek V4.1 Flash took its place. That DeepSeek V4.1 Flash is open weights is not verified here.
+The planned second model was `gpt-oss-120b`. On Nov 29, 2026 Fireworks listed it, but every call returned "Model not found", so DeepSeek V4.1 Flash took its place. DeepSeek publishes DeepSeek V4.1 Flash's weights under the MIT license ([model card](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash), read Nov 30, 2026); which checkpoint Fireworks served is not shown.
 
 Cost of the counted runs, from token usage: $4.36 of generation at Fireworks list price, and $11.15 of grading at the prices set in `judge.py` ($4 in, $20 out per million tokens).
 
@@ -129,7 +129,7 @@ The questions and gold answers come from Recourse and are under the MIT license 
 ## Notices
 
 - **CPT.** Some CMS pages in the `context` column, and one gold quote, mention CPT codes. CPT codes, descriptions and other data only are copyright 2024 American Medical Association. All rights reserved. CPT is a registered trademark of the American Medical Association.
-- **Built with Muse Spark Open.** The Muse Spark Open answers were generated with Meta's Muse Spark Open, under the Muse Model License. A model trained on those answers falls under that license.
-- **DeepSeek V4.1 Flash** is released by DeepSeek under the MIT license.
+- **Built with Muse Spark Open.** The Muse Spark Open answers were generated with Meta's Muse Spark Open, under the [Muse Model License](https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B/blob/main/LICENSE.md).
+- **DeepSeek V4.1 Flash** is released by DeepSeek under the MIT license (link above).
 - **Grades and reasons were written by Claude** (Anthropic). Please do not use the model answers or the grades to train competing models.
 - **Not advice.** Model answers, grades and reasons can be wrong. Check any rule against the policy page before relying on it. Nothing here is medical, legal or coverage advice.
